@@ -1,5 +1,7 @@
 # Stock monitoring and reorder alerts
 
+[![tests](https://github.com/adamjohnjones/northbridge-stock-alerts/actions/workflows/tests.yml/badge.svg)](https://github.com/adamjohnjones/northbridge-stock-alerts/actions/workflows/tests.yml)
+
 Finds the lines that will run out before the supplier can deliver, and says whether to move stock from another branch or buy more. Built for **Northbridge Health Supply, a fictional distributor. All data is synthetic.**
 
 ![Stock actions digest](docs/digest.png)
