@@ -1,0 +1,121 @@
+product_id,sku,product_name,category,supplier,unit_cost,list_price,reorder_level,lead_time_days
+1,NB-0001,Gloves item 01,Gloves & PPE,CarePoint Labs,6.48,11.05,200,3
+2,NB-0002,Gloves item 02,Gloves & PPE,Nordic Clinical,2.22,3.47,200,14
+3,NB-0003,Gloves item 03,Gloves & PPE,Vitalis Trading,3.39,4.78,40,5
+4,NB-0004,Gloves item 04,Gloves & PPE,Quillamed,4.38,5.99,40,3
+5,NB-0005,Gloves item 05,Gloves & PPE,CarePoint Labs,4.51,4.74,120,3
+6,NB-0006,Gloves item 06,Gloves & PPE,Quillamed,7.81,13.06,200,5
+7,NB-0007,Gloves item 07,Gloves & PPE,Nordic Clinical,2.32,3.62,40,10
+8,NB-0008,Gloves item 08,Gloves & PPE,Quillamed,6.45,11.03,80,5
+9,NB-0009,Gloves item 09,Gloves & PPE,Nordic Clinical,6.91,10.43,60,10
+10,NB-0010,Gloves item 10,Gloves & PPE,Nordic Clinical,8.93,13.17,80,3
+11,NB-0011,Gloves item 11,Gloves & PPE,Quillamed,2.22,3.29,60,21
+12,NB-0012,Gloves item 12,Gloves & PPE,Alba Sanitaria,8.19,13.83,80,5
+13,NB-0013,Gloves item 13,Gloves & PPE,SterileOne,5.93,9.01,80,5
+14,NB-0014,Gloves item 14,Gloves & PPE,MedixPro,2.97,5.46,40,5
+15,NB-0015,Gloves item 15,Gloves & PPE,Helix Devices,7.54,11.16,200,7
+16,NB-0016,Wound item 01,Wound Care,Vitalis Trading,19.35,20.66,80,3
+17,NB-0017,Wound item 02,Wound Care,Alba Sanitaria,6.0,13.27,200,3
+18,NB-0018,Wound item 03,Wound Care,Nordic Clinical,8.67,15.02,60,7
+19,NB-0019,Wound item 04,Wound Care,MedixPro,13.25,13.79,40,7
+20,NB-0020,Wound item 05,Wound Care,MedixPro,18.8,27.78,60,14
+21,NB-0021,Wound item 06,Wound Care,Alba Sanitaria,4.63,7.59,60,21
+22,NB-0022,Wound item 07,Wound Care,SterileOne,13.45,23.3,60,14
+23,NB-0023,Wound item 08,Wound Care,Quillamed,16.11,26.91,120,14
+24,NB-0024,Wound item 09,Wound Care,Nordic Clinical,7.71,7.88,200,5
+25,NB-0025,Wound item 10,Wound Care,Nordic Clinical,16.45,17.13,80,21
+26,NB-0026,Wound item 11,Wound Care,Helix Devices,13.25,23.28,60,10
+27,NB-0027,Wound item 12,Wound Care,Helix Devices,6.62,12.97,40,21
+28,NB-0028,Wound item 13,Wound Care,CarePoint Labs,15.28,16.32,60,5
+29,NB-0029,Wound item 14,Wound Care,CarePoint Labs,11.52,18.08,120,14
+30,NB-0030,Wound item 15,Wound Care,MedixPro,15.39,28.01,40,5
+31,NB-0031,Diagnostics item 01,Diagnostics,SterileOne,50.25,52.49,80,10
+32,NB-0032,Diagnostics item 02,Diagnostics,Helix Devices,68.6,126.78,60,5
+33,NB-0033,Diagnostics item 03,Diagnostics,MedixPro,92.28,130.36,40,14
+34,NB-0034,Diagnostics item 04,Diagnostics,MedixPro,87.99,131.78,200,3
+35,NB-0035,Diagnostics item 05,Diagnostics,Nordic Clinical,13.96,29.38,200,14
+36,NB-0036,Diagnostics item 06,Diagnostics,Quillamed,15.13,27.31,80,5
+37,NB-0037,Diagnostics item 07,Diagnostics,Helix Devices,35.33,56.6,80,3
+38,NB-0038,Diagnostics item 08,Diagnostics,CarePoint Labs,62.04,107.37,40,14
+39,NB-0039,Diagnostics item 09,Diagnostics,Quillamed,31.07,66.21,80,5
+40,NB-0040,Diagnostics item 10,Diagnostics,MedixPro,55.26,80.41,200,7
+41,NB-0041,Diagnostics item 11,Diagnostics,Alba Sanitaria,17.01,29.59,80,7
+42,NB-0042,Diagnostics item 12,Diagnostics,Vitalis Trading,70.43,106.16,200,10
+43,NB-0043,Diagnostics item 13,Diagnostics,MedixPro,87.01,169.85,40,7
+44,NB-0044,Diagnostics item 14,Diagnostics,Helix Devices,63.43,108.54,200,21
+45,NB-0045,Diagnostics item 15,Diagnostics,MedixPro,8.84,18.71,80,14
+46,NB-0046,Syringes item 01,Syringes & Needles,MedixPro,15.17,15.83,80,5
+47,NB-0047,Syringes item 02,Syringes & Needles,Alba Sanitaria,21.34,28.0,60,5
+48,NB-0048,Syringes item 03,Syringes & Needles,MedixPro,25.08,40.55,60,21
+49,NB-0049,Syringes item 04,Syringes & Needles,Nordic Clinical,24.34,30.38,80,5
+50,NB-0050,Syringes item 05,Syringes & Needles,Helix Devices,6.81,10.69,60,5
+51,NB-0051,Syringes item 06,Syringes & Needles,MedixPro,15.97,21.34,60,10
+52,NB-0052,Syringes item 07,Syringes & Needles,Vitalis Trading,26.47,46.77,80,21
+53,NB-0053,Syringes item 08,Syringes & Needles,Vitalis Trading,21.67,23.37,60,14
+54,NB-0054,Syringes item 09,Syringes & Needles,SterileOne,10.9,14.35,80,21
+55,NB-0055,Syringes item 10,Syringes & Needles,Nordic Clinical,15.35,23.24,80,3
+56,NB-0056,Syringes item 11,Syringes & Needles,Nordic Clinical,4.04,5.74,80,10
+57,NB-0057,Syringes item 12,Syringes & Needles,Vitalis Trading,21.27,29.0,200,7
+58,NB-0058,Syringes item 13,Syringes & Needles,Alba Sanitaria,12.48,19.52,60,10
+59,NB-0059,Syringes item 14,Syringes & Needles,SterileOne,13.86,19.78,200,3
+60,NB-0060,Syringes item 15,Syringes & Needles,Quillamed,9.46,12.62,120,10
+61,NB-0061,Orthopaedics item 01,Orthopaedics,Alba Sanitaria,50.26,69.84,40,7
+62,NB-0062,Orthopaedics item 02,Orthopaedics,Nordic Clinical,119.44,229.19,80,5
+63,NB-0063,Orthopaedics item 03,Orthopaedics,CarePoint Labs,39.31,119.24,120,10
+64,NB-0064,Orthopaedics item 04,Orthopaedics,SterileOne,109.99,227.18,120,10
+65,NB-0065,Orthopaedics item 05,Orthopaedics,CarePoint Labs,123.25,295.79,120,5
+66,NB-0066,Orthopaedics item 06,Orthopaedics,MedixPro,173.06,317.34,200,5
+67,NB-0067,Orthopaedics item 07,Orthopaedics,Quillamed,35.02,71.45,120,14
+68,NB-0068,Orthopaedics item 08,Orthopaedics,Helix Devices,162.18,335.4,60,21
+69,NB-0069,Orthopaedics item 09,Orthopaedics,Helix Devices,89.26,162.8,60,7
+70,NB-0070,Orthopaedics item 10,Orthopaedics,Quillamed,132.73,188.78,80,14
+71,NB-0071,Orthopaedics item 11,Orthopaedics,SterileOne,39.89,68.28,120,7
+72,NB-0072,Orthopaedics item 12,Orthopaedics,SterileOne,83.6,161.05,120,14
+73,NB-0073,Orthopaedics item 13,Orthopaedics,Quillamed,18.22,38.49,80,10
+74,NB-0074,Orthopaedics item 14,Orthopaedics,Nordic Clinical,172.32,277.31,120,5
+75,NB-0075,Orthopaedics item 15,Orthopaedics,Alba Sanitaria,95.13,148.39,120,5
+76,NB-0076,Dental item 01,Dental Supplies,MedixPro,39.72,75.87,40,21
+77,NB-0077,Dental item 02,Dental Supplies,Helix Devices,61.35,106.85,80,7
+78,NB-0078,Dental item 03,Dental Supplies,SterileOne,29.64,54.53,80,3
+79,NB-0079,Dental item 04,Dental Supplies,CarePoint Labs,53.69,129.89,40,3
+80,NB-0080,Dental item 05,Dental Supplies,Alba Sanitaria,17.96,18.5,120,21
+81,NB-0081,Dental item 06,Dental Supplies,CarePoint Labs,66.6,100.9,60,7
+82,NB-0082,Dental item 07,Dental Supplies,SterileOne,6.67,11.37,120,21
+83,NB-0083,Dental item 08,Dental Supplies,Vitalis Trading,43.49,76.16,200,3
+84,NB-0084,Dental item 09,Dental Supplies,Quillamed,41.79,44.08,40,14
+85,NB-0085,Dental item 10,Dental Supplies,Quillamed,5.82,8.54,120,21
+86,NB-0086,Dental item 11,Dental Supplies,Vitalis Trading,16.45,29.62,200,14
+87,NB-0087,Dental item 12,Dental Supplies,Nordic Clinical,35.22,63.93,40,7
+88,NB-0088,Dental item 13,Dental Supplies,SterileOne,20.85,29.99,80,3
+89,NB-0089,Dental item 14,Dental Supplies,Vitalis Trading,26.13,38.73,200,21
+90,NB-0090,Dental item 15,Dental Supplies,Nordic Clinical,41.13,69.23,40,5
+91,NB-0091,Mobility item 01,Mobility Aids,Helix Devices,225.66,339.99,120,3
+92,NB-0092,Mobility item 02,Mobility Aids,Vitalis Trading,124.21,156.76,200,7
+93,NB-0093,Mobility item 03,Mobility Aids,Helix Devices,241.75,306.72,80,7
+94,NB-0094,Mobility item 04,Mobility Aids,CarePoint Labs,85.85,140.68,200,21
+95,NB-0095,Mobility item 05,Mobility Aids,Vitalis Trading,122.23,153.2,40,5
+96,NB-0096,Mobility item 06,Mobility Aids,Alba Sanitaria,177.13,269.5,80,3
+97,NB-0097,Mobility item 07,Mobility Aids,Helix Devices,250.28,366.18,40,3
+98,NB-0098,Mobility item 08,Mobility Aids,Alba Sanitaria,218.37,307.86,40,7
+99,NB-0099,Mobility item 09,Mobility Aids,MedixPro,221.54,349.12,60,5
+100,NB-0100,Mobility item 10,Mobility Aids,Nordic Clinical,400.67,539.42,40,14
+101,NB-0101,Mobility item 11,Mobility Aids,Helix Devices,270.4,412.5,120,7
+102,NB-0102,Mobility item 12,Mobility Aids,MedixPro,416.21,573.8,200,21
+103,NB-0103,Mobility item 13,Mobility Aids,Nordic Clinical,329.84,461.82,60,14
+104,NB-0104,Mobility item 14,Mobility Aids,Helix Devices,41.02,57.41,80,3
+105,NB-0105,Mobility item 15,Mobility Aids,Vitalis Trading,308.64,443.69,200,21
+106,NB-0106,Surgical item 01,Surgical Disposables,Nordic Clinical,16.68,20.74,60,7
+107,NB-0107,Surgical item 02,Surgical Disposables,Vitalis Trading,9.86,14.39,120,3
+108,NB-0108,Surgical item 03,Surgical Disposables,Vitalis Trading,22.42,33.93,200,14
+109,NB-0109,Surgical item 04,Surgical Disposables,Vitalis Trading,10.34,16.22,40,3
+110,NB-0110,Surgical item 05,Surgical Disposables,MedixPro,42.41,60.68,80,14
+111,NB-0111,Surgical item 06,Surgical Disposables,Alba Sanitaria,46.84,56.15,200,10
+112,NB-0112,Surgical item 07,Surgical Disposables,Quillamed,32.55,46.59,120,7
+113,NB-0113,Surgical item 08,Surgical Disposables,SterileOne,11.65,17.23,200,3
+114,NB-0114,Surgical item 09,Surgical Disposables,SterileOne,22.98,35.34,200,3
+115,NB-0115,Surgical item 10,Surgical Disposables,Helix Devices,35.3,46.2,120,3
+116,NB-0116,Surgical item 11,Surgical Disposables,Helix Devices,35.66,51.44,120,3
+117,NB-0117,Surgical item 12,Surgical Disposables,MedixPro,40.02,58.71,200,10
+118,NB-0118,Surgical item 13,Surgical Disposables,Helix Devices,59.58,70.94,40,21
+119,NB-0119,Surgical item 14,Surgical Disposables,Helix Devices,32.91,44.48,120,5
+120,NB-0120,Surgical item 15,Surgical Disposables,Alba Sanitaria,13.81,16.98,40,7
